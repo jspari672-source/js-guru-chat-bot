@@ -1,0 +1,54 @@
+{
+  "init": false,
+  "last_update_id": 0,
+  "seen_news": [
+    "Canadian dollar edges higher as oil gains offset broad U.S. dollar strength",
+    "U.S. yields pause above 5% after sharpest jump in nearly three weeks",
+    "USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger"
+  ],
+  "alerted_cooldown": {
+    "EURJPY=X_SELL": 1796222964.728657,
+    "EURCAD=X_SELL": 1796222965.582751,
+    "GBPCAD=X_SELL": 1796222966.161258,
+    "CHFJPY=X_SELL": 1796222967.240454,
+    "AUDNZD=X_BUY": 1796222967.903684
+  },
+  "active_trades": {
+    "EURCAD=X": {
+      "pair": "EUR/CAD",
+      "side": "SELL",
+      "entry": 1.5447299480438232,
+      "sl": 1.5487404305364352,
+      "t1": 1.5375110795571219,
+      "t2": 1.531896404067465,
+      "t1_hit": false
+    },
+    "GBPCAD=X": {
+      "pair": "GBP/CAD",
+      "side": "SELL",
+      "entry": 1.853219985961914,
+      "sl": 1.8566472450565878,
+      "t1": 1.8470509195915013,
+      "t2": 1.842252756858958,
+      "t1_hit": false
+    },
+    "CHFJPY=X": {
+      "pair": "CHF/JPY",
+      "side": "SELL",
+      "entry": 189.3419952392578,
+      "sl": 190.01628719155005,
+      "t1": 188.1282697251318,
+      "t2": 187.18426099192266,
+      "t1_hit": false
+    },
+    "AUDNZD=X": {
+      "pair": "AUD/NZD",
+      "side": "BUY",
+      "entry": 1.2243000268936157,
+      "sl": 1.2211439282171372,
+      "t1": 1.229981004511277,
+      "t2": 1.234399542658347,
+      "t1_hit": false
+    }
+  }
+}
