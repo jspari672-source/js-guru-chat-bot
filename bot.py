@@ -6,16 +6,15 @@ import numpy as np
 import pandas as pd
 import yfinance as yf
 import requests
-import time
 
 CFG = {
-    "telegram_token": "9066551976:AAHbOkhrj-49-ixUSNXB_HLMAaglS-Tpj_M",
-    "default_chat_id": "8614440597",
+    "telegram_token": os.getenv("TELEGRAM_TOKEN", "9066551976:AAHbOkhrj-49-ixUSNXB_HLMAaglS-Tpj_M"),
+    "default_chat_id": os.getenv("TELEGRAM_CHAT_ID", "8614440597"),
     "state_file": "js_forex_atoz_state.json",
     "account_balance_usd": 100.0,
     "risk_per_trade_pct": 0.02,
-    "max_active_trades": 5,
-    "cooldown_hours": 2,  # 2 ghante tak same pair par dobara signal nahi dega
+    "max_active_trades": 6,
+    "cooldown_hours": 1.5,  # 90 minute baad naya breakout/crossover aane par phir signal dega
 }
 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
@@ -30,7 +29,7 @@ FOREX_PAIRS = {
     "NZDUSD=X": ("NZD/USD", "Major | Kiwi"),
     "USDINR=X": ("USD/INR", "Emerging | Rupee"),
     "EURJPY=X": ("EUR/JPY", "Cross | Yen"),
-    "GBPJPY=X": ("GBP/JPY", "Cross | Beast (High Volatility)"),
+    "GBPJPY=X": ("GBP/JPY", "Cross | Beast"),
     "EURGBP=X": ("EUR/GBP", "Cross | Euro-Pound"),
     "EURAUD=X": ("EUR/AUD", "Cross | Euro-Aussie"),
     "EURCAD=X": ("EUR/CAD", "Cross | Euro-Loonie"),
@@ -88,7 +87,7 @@ def get_active_forex_sessions(n):
     elif 13.5 <= h < 14.5:
         overlap = "⚡ Tokyo + London Overlap (European Open Volatility)"
     elif 5.5 <= h < 12.5:
-        overlap = "🐢 Asian Range Session (Range-Bound / Liquidity Build-up)"
+        overlap = "🐢 Asian Range Session (Range-Bound)"
     else:
         overlap = "🌙 Late NY / Pre-Sydney Session"
 
@@ -105,12 +104,10 @@ def fmt_fx(ticker, price):
 
 
 def pip_multiplier(ticker):
-    if "JPY" in ticker:
+    if "JPY" in ticker or ticker == "USDINR=X":
         return 100.0
     elif ticker in ("GC=F", "SI=F"):
         return 10.0
-    elif ticker == "USDINR=X":
-        return 100.0
     else:
         return 10000.0
 
@@ -162,7 +159,7 @@ def process_telegram_updates(state):
         return list(ids), commands
     try:
         offset = state.get("last_update_id", 0) + 1 if state.get("last_update_id", 0) else None
-        params = {"timeout": 5}
+        params = {"timeout": 3}
         if offset:
             params["offset"] = offset
         r = requests.get(f"https://api.telegram.org/bot{CFG['telegram_token']}/getUpdates", params=params, timeout=10).json()
@@ -216,8 +213,8 @@ def calculate_forex_anti_hunt_sl(ticker, df, curr_price, side, atr):
     if pd.isna(atr) or atr <= 0:
         atr = curr_price * 0.003
 
-    swing_low = float(low.iloc[-16:-1].min())
-    swing_high = float(high.iloc[-16:-1].max())
+    swing_low = float(low.iloc[-15:-1].min())
+    swing_high = float(high.iloc[-15:-1].max())
     pdl = float(low.iloc[-25:-1].min())
     pdh = float(high.iloc[-25:-1].max())
 
@@ -258,7 +255,7 @@ def check_breaking_forex_news(state, chat_ids):
         try:
             r = requests.get(url, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
             root = ET.fromstring(r.content)
-            for item in root.findall(".//item")[:4]:
+            for item in root.findall(".//item")[:3]:
                 title = (item.findtext("title") or "").strip()
                 link = (item.findtext("link") or "").strip()
                 if not title or title in state["seen_news"]:
@@ -270,87 +267,92 @@ def check_breaking_forex_news(state, chat_ids):
             pass
 
     if alerts:
-        notify("📰 BREAKING FOREX & CENTRAL BANK NEWS\n━━━━━━━━━━━━━━━━━━━━━━\n" + "\n\n".join(alerts[:4]), chat_ids)
+        notify("📰 BREAKING FOREX NEWS\n━━━━━━━━━━━━━━━━━━━━━━\n" + "\n\n".join(alerts[:3]), chat_ids)
 
 
-def get_macro_snapshot():
-    snap = {}
-    for t in ["DX-Y.NYB", "^TNX"]:
-        try:
-            df = yf.download(t, period="5d", interval="1h", progress=False)
-            if isinstance(df.columns, pd.MultiIndex):
-                df.columns = df.columns.get_level_values(0)
-            if len(df) >= 25:
-                curr = float(df["Close"].iloc[-1])
-                prev = float(df["Close"].iloc[-25])
-                chg = ((curr - prev) / prev) * 100
-                snap[t] = (curr, chg)
-        except Exception:
-            pass
-    return snap
-
-
-def analyze_forex_pair(ticker, pair_name, category, movers, dxy_chg, state):
+def analyze_forex_pair(ticker, pair_name, category, state):
     try:
-        df = yf.download(ticker, period="30d", interval="1h", progress=False)
+        # 15m data use kar rahe hain taaki har 15 min me fresh breakout aur EMA 9/15 crossover mile
+        df = yf.download(ticker, period="10d", interval="15m", progress=False)
         if isinstance(df.columns, pd.MultiIndex):
             df.columns = df.columns.get_level_values(0)
         if len(df) < 210:
             return None
 
-        close, high, low = df["Close"], df["High"], df["Low"]
-        vol = df["Volume"] if "Volume" in df.columns and df["Volume"].sum() > 0 else (high - low) * 100000
+        close, high, low, open_p = df["Close"], df["High"], df["Low"], df["Open"]
 
         curr_price = float(close.iloc[-1])
-        prev_1h = float(close.iloc[-2])
-        prev_24h = float(close.iloc[-25])
-        chg_1h = ((curr_price - prev_1h) / prev_1h) * 100
-        chg_24h = ((curr_price - prev_24h) / prev_24h) * 100
+        curr_open = float(open_p.iloc[-1])
 
-        movers[ticker] = (curr_price, chg_24h)
-
-        ema9 = float(close.ewm(span=9, adjust=False).mean().iloc[-1])
-        ema15 = float(close.ewm(span=15, adjust=False).mean().iloc[-1])
+        ema9_series = close.ewm(span=9, adjust=False).mean()
+        ema15_series = close.ewm(span=15, adjust=False).mean()
         ema50 = float(close.ewm(span=50, adjust=False).mean().iloc[-1])
         ema200 = float(close.ewm(span=200, adjust=False).mean().iloc[-1])
+
+        ema9_now, ema9_prev = float(ema9_series.iloc[-1]), float(ema9_series.iloc[-2])
+        ema15_now, ema15_prev = float(ema15_series.iloc[-1]), float(ema15_series.iloc[-2])
+
         rsi = float(compute_rsi(close, 14).iloc[-1])
         adx, atr = compute_adx_atr(df, 14)
 
-        recent_high = float(high.iloc[-21:-1].max())
-        recent_low = float(low.iloc[-21:-1].min())
+        # Pichhli 16 candles ka Breakout / Breakdown level
+        recent_high = float(high.iloc[-17:-1].max())
+        recent_low = float(low.iloc[-17:-1].min())
+
+        # Fresh EMA 9 / 15 Crossover Check
+        bull_cross = (ema9_prev <= ema15_prev) and (ema9_now > ema15_now)
+        bear_cross = (ema9_prev >= ema15_prev) and (ema9_now < ema15_now)
+
+        # Breakout / Breakdown Check
+        price_breakout = (curr_price > recent_high) and (ema9_now > ema15_now)
+        price_breakdown = (curr_price < recent_low) and (ema9_now < ema15_now)
 
         side = None
+        trigger_reason = ""
         score = 0
 
-        # Breakout + EMA 9/15 Confirmation + Fake Filter
-        if (curr_price > recent_high) and (ema9 > ema15) and (curr_price > ema50):
-            if (rsi > 50) and (adx > 20):
+        # BUY CONDITION (No Fake Signal Filter: ADX > 18, RSI > 52, Green Candle, Above EMA 50)
+        if (price_breakout or bull_cross) and (curr_price > ema50) and (curr_price > curr_open):
+            if (52 < rsi < 75) and (adx > 18):
                 side = "BUY"
-                score = 85 + (10 if curr_price > ema200 else 0)
+                score = 85 + (10 if curr_price > ema200 else 0) + (5 if (price_breakout and bull_cross) else 0)
+                if price_breakout and bull_cross:
+                    trigger_reason = "Breakout + Fresh EMA 9/15 Bullish Cross"
+                elif price_breakout:
+                    trigger_reason = "Resistance Breakout + EMA 9 > 15 Confirmed"
+                else:
+                    trigger_reason = "Fresh EMA 9/15 Bullish Crossover"
 
-        elif (curr_price < recent_low) and (ema9 < ema15) and (curr_price < ema50):
-            if (rsi < 50) and (adx > 20):
+        # SELL CONDITION (No Fake Signal Filter: ADX > 18, RSI < 48, Red Candle, Below EMA 50)
+        elif (price_breakdown or bear_cross) and (curr_price < ema50) and (curr_price < curr_open):
+            if (25 < rsi < 48) and (adx > 18):
                 side = "SELL"
-                score = 85 + (10 if curr_price < ema200 else 0)
+                score = 85 + (10 if curr_price < ema200 else 0) + (5 if (price_breakdown and bear_cross) else 0)
+                if price_breakdown and bear_cross:
+                    trigger_reason = "Breakdown + Fresh EMA 9/15 Bearish Cross"
+                elif price_breakdown:
+                    trigger_reason = "Support Breakdown + EMA 9 < 15 Confirmed"
+                else:
+                    trigger_reason = "Fresh EMA 9/15 Bearish Crossover"
 
         if side:
             cooldown_key = f"{ticker}_{side}"
             if cooldown_key in state["alerted_cooldown"]:
                 last_alert_time = state["alerted_cooldown"][cooldown_key]
-                if (dt.datetime.now().timestamp() - last_alert_time) < (CFG["cooldown_hours"] * 3600): 
+                if (dt.datetime.now().timestamp() - last_alert_time) < (CFG["cooldown_hours"] * 3600):
                     return None
-            
+
             state["alerted_cooldown"][cooldown_key] = dt.datetime.now().timestamp()
 
             sl, t1, t2, sl_pips, t1_pips, t2_pips, sl_note = calculate_forex_anti_hunt_sl(ticker, df, curr_price, side, atr)
             risk_usd = round(CFG["account_balance_usd"] * CFG["risk_per_trade_pct"], 2)
             rec_lot = max(0.01, round(risk_usd / max(sl_pips * 10.0, 0.1), 2))
-            
+
             return {
                 "side": side, "score": min(100, score),
                 "ticker": ticker, "pair": pair_name, "category": category,
-                "price": curr_price, "chg_1h": round(chg_1h, 2), "chg_24h": round(chg_24h, 2),
-                "rsi": round(rsi, 1), "adx": round(adx, 1), "atr": atr,
+                "price": curr_price, "trigger": trigger_reason,
+                "rsi": round(rsi, 1), "adx": round(adx, 1),
                 "sl": sl, "sl_pips": sl_pips, "sl_note": sl_note,
                 "t1": t1, "t1_pips": t1_pips, "t2": t2, "t2_pips": t2_pips,
                 "rec_lot": rec_lot, "risk_usd": risk_usd
@@ -384,7 +386,7 @@ def track_forex_trades(state, chat_ids):
             elif t1_hit and not trade.get("t1_hit"):
                 trade["t1_hit"] = True
                 trade["sl"] = trade["entry"]
-                notify(f"🎯 FOREX {side} TARGET 1 HIT! | {pair}\nEntry: {fmt_fx(ticker, trade['entry'])} -> Current: {fmt_fx(ticker, ltp)}\n✅ 50% Profit book karein! SL automatically Entry ({fmt_fx(ticker, trade['entry'])}) par lock ho gaya hai.", chat_ids)
+                notify(f"🎯 FOREX {side} TARGET 1 HIT! | {pair}\nEntry: {fmt_fx(ticker, trade['entry'])} -> Current: {fmt_fx(ticker, ltp)}\n✅ 50% Profit book karein! SL Entry par lock ho gaya hai.", chat_ids)
             elif sl_hit:
                 status = "BREAKEVEN TRAIL EXIT" if trade.get("t1_hit") else "ANTI-HUNT STOP-LOSS HIT"
                 notify(f"🛑 {status} | {pair}\nEntry: {fmt_fx(ticker, trade['entry'])} -> Exit: {fmt_fx(ticker, ltp)}", chat_ids)
@@ -400,14 +402,14 @@ def main():
     state = load_state()
     chat_ids, commands = process_telegram_updates(state)
     n = now_ist()
-    
+
     for cid, cmd in commands:
         if cmd in ("/start", "/status"):
             status_txt = "OPEN (24x5 Live)" if is_forex_market_open(n) else "WEEKEND CLOSED (Opens Mon 03:30 AM IST)"
-            notify(f"✅ JS Forex A-to-Z Pro Bot Active!\n🕒 IST: {n:%d-%b %I:%M %p}\n📡 Market: {status_txt}\n📌 Active Trades: {len(state['active_trades'])}/{CFG['max_active_trades']}", [cid])
+            notify(f"✅ JS Forex Pro Bot Active!\n🕒 IST: {n:%d-%b %I:%M %p}\n📡 Market: {status_txt}\n📌 Active Trades: {len(state['active_trades'])}/{CFG['max_active_trades']}", [cid])
         elif cmd == "/sessions":
             sess, ov = get_active_forex_sessions(n)
-            notify(f"🌐 FOREX SESSIONS (IST)\n━━━━━━━━━━━━━━━━━━━━━━\n🇦🇺 Sydney: 03:30 AM – 12:30 PM\n🇯🇵 Tokyo: 05:30 AM – 02:30 PM\n🇬🇧 London: 01:30 PM – 10:30 PM\n🇺🇸 New York: 06:30 PM – 03:30 AM\n━━━━━━━━━━━━━━━━━━━━━━\n🟢 Abhi Active: {sess}\n⚡ Status: {ov}", [cid])
+            notify(f"🌐 FOREX SESSIONS (IST)\n━━━━━━━━━━━━━━━━━━━━━━\n🇦🇺 Sydney: 03:30 AM – 12:30 PM\n🇯🇵 Tokyo: 05:30 AM – 02:30 PM\n🇬🇧 London: 01:30 PM – 10:30 PM\n🇺🇸 New York: 06:30 PM – 03:30 AM\n━━━━━━━━━━━━━━━━━━━━━━\n🟢 Active: {sess}\n⚡ {ov}", [cid])
         elif cmd == "/positions":
             if state["active_trades"]:
                 pos_lines = ["📌 ACTIVE FOREX POSITIONS:"]
@@ -420,45 +422,38 @@ def main():
     check_breaking_forex_news(state, chat_ids)
 
     if not is_forex_market_open(n):
-        if any(cmd == "/report" for _, cmd in commands):
-            notify("⏸️ Forex Market abhi Weekend par band hai (Monday 03:30 AM IST par khulega).", chat_ids)
+        print(f"[{n:%I:%M %p}] Weekend Market Band Hai.")
         save_state(state)
         return
 
     track_forex_trades(state, chat_ids)
 
-    macro_snap = get_macro_snapshot()
-    dxy_val, dxy_chg = macro_snap.get("DX-Y.NYB", (0.0, 0.0))
-
-    movers = {}
     signals_found = []
-
     for ticker, (pair_name, category) in FOREX_PAIRS.items():
-        signal = analyze_forex_pair(ticker, pair_name, category, movers, dxy_chg, state)
+        signal = analyze_forex_pair(ticker, pair_name, category, state)
         if signal:
             signals_found.append(signal)
 
     if signals_found:
         signals_found.sort(key=lambda x: x["score"], reverse=True)
-        for sig in signals_found[:3]:
+        for sig in signals_found[:4]:
             msg = (
-                f"🚨 **{sig['side']} SIGNAL: {sig['pair']}**\n"
+                f"🚨 {sig['side']} SIGNAL: {sig['pair']}\n"
                 f"━━━━━━━━━━━━━━━━━━━━━━\n"
-                f"💵 **Entry Price:** {fmt_fx(sig['ticker'], sig['price'])}\n"
-                f"📊 **Score:** {sig['score']}/100\n"
-                f"📈 **Trend:** {sig['category']}\n"
+                f"💵 Entry: {fmt_fx(sig['ticker'], sig['price'])}\n"
+                f"📊 Score: {sig['score']}/100 ({sig['category']})\n"
+                f"⚡ Trigger: {sig['trigger']}\n"
                 f"━━━━━━━━━━━━━━━━━━━━━━\n"
-                f"🛑 **Stop Loss (SL):** {fmt_fx(sig['ticker'], sig['sl'])} ({sig['sl_pips']} pips)\n"
-                f"🎯 **Target 1 (T1):** {fmt_fx(sig['ticker'], sig['t1'])} ({sig['t1_pips']} pips)\n"
-                f"🏆 **Target 2 (T2):** {fmt_fx(sig['ticker'], sig['t2'])} ({sig['t2_pips']} pips)\n"
+                f"🛑 Stop Loss: {fmt_fx(sig['ticker'], sig['sl'])} ({sig['sl_pips']} pips)\n"
+                f"🎯 Target 1: {fmt_fx(sig['ticker'], sig['t1'])} ({sig['t1_pips']} pips)\n"
+                f"🏆 Target 2: {fmt_fx(sig['ticker'], sig['t2'])} ({sig['t2_pips']} pips)\n"
                 f"━━━━━━━━━━━━━━━━━━━━━━\n"
-                f"💰 **Rec. Lot Size:** {sig['rec_lot']} (Risk: ${sig['risk_usd']})\n"
-                f"🔍 **RSI:** {sig['rsi']} | **ADX:** {sig['adx']}\n"
-                f"🛡️ **SL Note:** {sig['sl_note']}\n"
-                f"⏱️ **Breakout Confirmed by EMA 9/15**"
+                f"💰 Lot Size: {sig['rec_lot']} (Risk: ${sig['risk_usd']})\n"
+                f"🔍 RSI: {sig['rsi']} | ADX: {sig['adx']}\n"
+                f"🛡️ {sig['sl_note']}"
             )
             notify(msg, chat_ids)
-            
+
             if len(state["active_trades"]) < CFG["max_active_trades"]:
                 state["active_trades"][sig['ticker']] = {
                     "pair": sig['pair'],
@@ -472,25 +467,6 @@ def main():
 
     save_state(state)
 
-# ==========================================
-# 24 HOURS AUTO LOOP SYSTEM (YAHAN SE SHURU)
-# ==========================================
+
 if __name__ == "__main__":
-    print("🚀 24x5 Forex Bot Start Ho Gaya Hai...")
-    notify("🚀 **Bot 24x5 Mode Me Start Ho Gaya Hai!**\nAb ye har 15 minute me market check karega aur naye signals bhejega.", [CFG["default_chat_id"]])
-    
-    while True:
-        try:
-            n = now_ist()
-            # Market open hai ya nahi check karega
-            if is_forex_market_open(n):
-                main() # Main function chalayega (signals check)
-            else:
-                print(f"[{n:%I:%M %p}] Market Band Hai (Weekend). Bot Wait kar raha hai...")
-            
-            # Har 15 minute (900 seconds) baad wapas check karega
-            time.sleep(900) 
-            
-        except Exception as e:
-            print("Loop Error:", e)
-            time.sleep(60) # Agar error aaye toh 1 minute wait karke phir try karega
+    main()
