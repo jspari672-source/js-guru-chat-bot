@@ -8,7 +8,7 @@ import yfinance as yf
 import requests
 
 CFG = {
-    "telegram_token": os.getenv("TELEGRAM_TOKEN", "9066551976:AAHbOkhrj-49-ixUSNXB_HLMAaglS-Tpj_M"),
+    "telegram_token": os.getenv("TELEGRAM_TOKEN", "9139686085:AAG2_Wasg3zES6w7Tq90ys2o4-Nn6wsQF_Q"),
     "default_chat_id": os.getenv("TELEGRAM_CHAT_ID", "8614440597"),
     "state_file": "js_forex_atoz_state.json",
     "account_balance_usd": 100.0,
