@@ -1,12 +1,15 @@
-name: Forex Bot
+name: Forex Bot 24x5
 
 on:
   schedule:
-    - cron: '0 */5 * * *' # Har 5 ghante baad bot khud start hoga
-  workflow_dispatch: # Aap manually bhi start kar sakte hain
+    - cron: '*/15 * * * *' # Har 15 minute me automatically chalega
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
-  build:
+  run-bot:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
@@ -18,8 +21,15 @@ jobs:
           python-version: '3.10'
 
       - name: Install dependencies
-        run: |
-          pip install yfinance pandas numpy requests
+        run: pip install yfinance pandas numpy requests
 
-      - name: Run Bot
+      - name: Run Forex Bot
         run: python bot.py
+
+      - name: Save Bot State
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add js_forex_atoz_state.json
+          git diff --staged --quiet || git commit -m "Update forex bot state"
+          git push
