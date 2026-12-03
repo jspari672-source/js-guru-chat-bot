@@ -4,16 +4,12 @@
   "seen_news": [
     "Canadian dollar edges higher as oil gains offset broad U.S. dollar strength",
     "U.S. yields pause above 5% after sharpest jump in nearly three weeks",
-    "USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger"
+    "USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger",
+    "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
+    "Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert",
+    "Sterling today: Pound falls to lowest since April 2025 as dollar firms"
   ],
-  "alerted_cooldown": {
-    "EURJPY=X_SELL": 1796222964.728657,
-    "EURCAD=X_SELL": 1796222965.582751,
-    "GBPCAD=X_SELL": 1796222966.161258,
-    "CHFJPY=X_SELL": 1796222967.240454,
-    "AUDNZD=X_BUY": 1796222967.903684,
-    "AUDJPY=X_BUY": 1796223829.501595
-  },
+  "alerted_cooldown": {},
   "active_trades": {
     "EURCAD=X": {
       "pair": "EUR/CAD",
@@ -49,15 +45,6 @@
       "sl": 1.2211439282171372,
       "t1": 1.229981004511277,
       "t2": 1.234399542658347,
-      "t1_hit": false
-    },
-    "AUDJPY=X": {
-      "pair": "AUD/JPY",
-      "side": "BUY",
-      "entry": 107.0250015258789,
-      "sl": 106.62584460741088,
-      "t1": 107.74348397912135,
-      "t2": 108.30230366497658,
       "t1_hit": false
     }
   }
