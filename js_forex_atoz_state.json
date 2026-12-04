@@ -7,9 +7,12 @@
     "USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger",
     "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
     "Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert",
-    "Sterling today: Pound falls to lowest since April 2025 as dollar firms"
+    "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
+    "Dollar on five-day win streak, yen on watch after Bessent and Katayama call"
   ],
-  "alerted_cooldown": {},
+  "alerted_cooldown": {
+    "GBPCAD=X_SELL": 1796356457.278892
+  },
   "active_trades": {
     "EURCAD=X": {
       "pair": "EUR/CAD",
@@ -23,10 +26,10 @@
     "GBPCAD=X": {
       "pair": "GBP/CAD",
       "side": "SELL",
-      "entry": 1.853219985961914,
-      "sl": 1.8566472450565878,
-      "t1": 1.8470509195915013,
-      "t2": 1.842252756858958,
+      "entry": 1.848389983177185,
+      "sl": 1.8508886400304447,
+      "t1": 1.8438924008413176,
+      "t2": 1.8403942812467542,
       "t1_hit": false
     },
     "CHFJPY=X": {
