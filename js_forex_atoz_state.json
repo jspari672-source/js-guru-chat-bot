@@ -15,9 +15,7 @@
     "What should forex traders watch as Fed and SNB decisions loom? UBS weighs in",
     "Dollar retreats after US jobs data but gained for sixth straight week"
   ],
-  "alerted_cooldown": {
-    "GBPCAD=X_SELL": 1796356457.278892
-  },
+  "alerted_cooldown": {},
   "active_trades": {
     "EURCAD=X": {
       "pair": "EUR/CAD",
