@@ -14,7 +14,10 @@
     "U.S. Treasury yields fall after shock payrolls contraction",
     "What should forex traders watch as Fed and SNB decisions loom? UBS weighs in",
     "Dollar retreats after US jobs data but gained for sixth straight week",
-    "Bitcoin down 13.8% at $41,399"
+    "Bitcoin down 13.8% at $41,399",
+    "U.S. yields  steady after recent surge; braces for Fed and supply test",
+    "Dollar pauses off 21-Month peak ahead of central bank gauntlet",
+    "Sterling today: Pound edges up as dollar eases before Fed"
   ],
   "alerted_cooldown": {},
   "active_trades": {
@@ -40,19 +43,10 @@
       "pair": "CHF/JPY",
       "side": "SELL",
       "entry": 189.3419952392578,
-      "sl": 190.01628719155005,
+      "sl": 189.3419952392578,
       "t1": 188.1282697251318,
       "t2": 187.18426099192266,
-      "t1_hit": false
-    },
-    "AUDNZD=X": {
-      "pair": "AUD/NZD",
-      "side": "BUY",
-      "entry": 1.2243000268936157,
-      "sl": 1.2211439282171372,
-      "t1": 1.229981004511277,
-      "t2": 1.234399542658347,
-      "t1_hit": false
+      "t1_hit": true
     }
   }
 }
