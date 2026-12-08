@@ -17,28 +17,14 @@
     "Bitcoin down 13.8% at $41,399",
     "U.S. yields  steady after recent surge; braces for Fed and supply test",
     "Dollar pauses off 21-Month peak ahead of central bank gauntlet",
-    "Sterling today: Pound edges up as dollar eases before Fed"
+    "Sterling today: Pound edges up as dollar eases before Fed",
+    "BofA recommends selling AUD/NZD ahead of central bank meetings"
   ],
-  "alerted_cooldown": {},
+  "alerted_cooldown": {
+    "GBPJPY=X_BUY": 1796701357.550902,
+    "NZDJPY=X_BUY": 1796701358.949192
+  },
   "active_trades": {
-    "EURCAD=X": {
-      "pair": "EUR/CAD",
-      "side": "SELL",
-      "entry": 1.5447299480438232,
-      "sl": 1.5487404305364352,
-      "t1": 1.5375110795571219,
-      "t2": 1.531896404067465,
-      "t1_hit": false
-    },
-    "GBPCAD=X": {
-      "pair": "GBP/CAD",
-      "side": "SELL",
-      "entry": 1.848389983177185,
-      "sl": 1.8508886400304447,
-      "t1": 1.8438924008413176,
-      "t2": 1.8403942812467542,
-      "t1_hit": false
-    },
     "CHFJPY=X": {
       "pair": "CHF/JPY",
       "side": "SELL",
@@ -47,6 +33,24 @@
       "t1": 188.1282697251318,
       "t2": 187.18426099192266,
       "t1_hit": true
+    },
+    "NZDJPY=X": {
+      "pair": "NZD/JPY",
+      "side": "BUY",
+      "entry": 86.67900085449219,
+      "sl": 86.36115909221962,
+      "t1": 87.2511160265828,
+      "t2": 87.69609449376439,
+      "t1_hit": false
+    },
+    "GBPJPY=X": {
+      "pair": "GBP/JPY",
+      "side": "BUY",
+      "entry": 208.36199951171875,
+      "sl": 207.99636773056966,
+      "t1": 209.02013671778712,
+      "t2": 209.53202121139583,
+      "t1_hit": false
     }
   }
 }
