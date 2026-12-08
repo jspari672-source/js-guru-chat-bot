@@ -18,11 +18,16 @@
     "U.S. yields  steady after recent surge; braces for Fed and supply test",
     "Dollar pauses off 21-Month peak ahead of central bank gauntlet",
     "Sterling today: Pound edges up as dollar eases before Fed",
-    "BofA recommends selling AUD/NZD ahead of central bank meetings"
+    "BofA recommends selling AUD/NZD ahead of central bank meetings",
+    "Canadian dollar steadies as oil weighs, traders await central bank rate decisions",
+    "U.S. yields edge higher ahead of auction and Fed decision",
+    "Sterling today: Pound steady as dollar braces for Fed decision"
   ],
   "alerted_cooldown": {
     "GBPJPY=X_BUY": 1796701357.550902,
-    "NZDJPY=X_BUY": 1796701358.949192
+    "NZDJPY=X_BUY": 1796701358.949192,
+    "USDJPY=X_BUY": 1796741807.576815,
+    "GBPCHF=X_BUY": 1796741809.933412
   },
   "active_trades": {
     "CHFJPY=X": {
@@ -50,6 +55,24 @@
       "sl": 207.99636773056966,
       "t1": 209.02013671778712,
       "t2": 209.53202121139583,
+      "t1_hit": false
+    },
+    "USDJPY=X": {
+      "pair": "USD/JPY",
+      "side": "BUY",
+      "entry": 160.72799682617188,
+      "sl": 160.478487300977,
+      "t1": 161.17711397152263,
+      "t2": 161.52642730679545,
+      "t1_hit": false
+    },
+    "GBPCHF=X": {
+      "pair": "GBP/CHF",
+      "side": "BUY",
+      "entry": 1.1122900247573853,
+      "sl": 1.108970153390273,
+      "t1": 1.1182657932181874,
+      "t2": 1.1229136131321447,
       "t1_hit": false
     }
   }
