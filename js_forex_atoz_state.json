@@ -23,16 +23,18 @@
     "U.S. yields edge higher ahead of auction and Fed decision",
     "Sterling today: Pound steady as dollar braces for Fed decision",
     "Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
-    "Nomura raises Bank of England rate hike forecast to three"
+    "Nomura raises Bank of England rate hike forecast to three",
+    "Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
+    "Euro yields hold near 4-month lows ahead of Fed rate call"
   ],
   "alerted_cooldown": {
-    "GBPJPY=X_BUY": 1796701357.550902,
-    "NZDJPY=X_BUY": 1796701358.949192,
     "USDJPY=X_BUY": 1796741807.576815,
     "GBPCHF=X_BUY": 1796741809.933412,
     "GBPAUD=X_SELL": 1796778835.188146,
     "AUDJPY=X_BUY": 1796778835.541604,
-    "AUDCAD=X_BUY": 1796778836.029535
+    "AUDCAD=X_BUY": 1796778836.029535,
+    "EURCAD=X_BUY": 1796820812.339248,
+    "GBPCAD=X_BUY": 1796820813.055304
   },
   "active_trades": {
     "CHFJPY=X": {
@@ -53,23 +55,14 @@
       "t2": 87.69609449376439,
       "t1_hit": true
     },
-    "GBPJPY=X": {
-      "pair": "GBP/JPY",
-      "side": "BUY",
-      "entry": 208.36199951171875,
-      "sl": 208.36199951171875,
-      "t1": 209.02013671778712,
-      "t2": 209.53202121139583,
-      "t1_hit": true
-    },
     "USDJPY=X": {
       "pair": "USD/JPY",
       "side": "BUY",
       "entry": 160.72799682617188,
-      "sl": 160.478487300977,
+      "sl": 160.72799682617188,
       "t1": 161.17711397152263,
       "t2": 161.52642730679545,
-      "t1_hit": false
+      "t1_hit": true
     },
     "GBPCHF=X": {
       "pair": "GBP/CHF",
@@ -87,6 +80,15 @@
       "sl": 105.62522467356825,
       "t1": 106.45338892253808,
       "t2": 106.86747104702299,
+      "t1_hit": false
+    },
+    "EURCAD=X": {
+      "pair": "EUR/CAD",
+      "side": "BUY",
+      "entry": 1.5498000383377075,
+      "sl": 1.5468395245218414,
+      "t1": 1.5551289632062666,
+      "t2": 1.5592736825484792,
       "t1_hit": false
     }
   }
