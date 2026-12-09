@@ -21,13 +21,18 @@
     "BofA recommends selling AUD/NZD ahead of central bank meetings",
     "Canadian dollar steadies as oil weighs, traders await central bank rate decisions",
     "U.S. yields edge higher ahead of auction and Fed decision",
-    "Sterling today: Pound steady as dollar braces for Fed decision"
+    "Sterling today: Pound steady as dollar braces for Fed decision",
+    "Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
+    "Nomura raises Bank of England rate hike forecast to three"
   ],
   "alerted_cooldown": {
     "GBPJPY=X_BUY": 1796701357.550902,
     "NZDJPY=X_BUY": 1796701358.949192,
     "USDJPY=X_BUY": 1796741807.576815,
-    "GBPCHF=X_BUY": 1796741809.933412
+    "GBPCHF=X_BUY": 1796741809.933412,
+    "GBPAUD=X_SELL": 1796778835.188146,
+    "AUDJPY=X_BUY": 1796778835.541604,
+    "AUDCAD=X_BUY": 1796778836.029535
   },
   "active_trades": {
     "CHFJPY=X": {
@@ -43,19 +48,19 @@
       "pair": "NZD/JPY",
       "side": "BUY",
       "entry": 86.67900085449219,
-      "sl": 86.36115909221962,
+      "sl": 86.67900085449219,
       "t1": 87.2511160265828,
       "t2": 87.69609449376439,
-      "t1_hit": false
+      "t1_hit": true
     },
     "GBPJPY=X": {
       "pair": "GBP/JPY",
       "side": "BUY",
       "entry": 208.36199951171875,
-      "sl": 207.99636773056966,
+      "sl": 208.36199951171875,
       "t1": 209.02013671778712,
       "t2": 209.53202121139583,
-      "t1_hit": false
+      "t1_hit": true
     },
     "USDJPY=X": {
       "pair": "USD/JPY",
@@ -73,6 +78,15 @@
       "sl": 1.108970153390273,
       "t1": 1.1182657932181874,
       "t2": 1.1229136131321447,
+      "t1_hit": false
+    },
+    "AUDJPY=X": {
+      "pair": "AUD/JPY",
+      "side": "BUY",
+      "entry": 105.9209976196289,
+      "sl": 105.62522467356825,
+      "t1": 106.45338892253808,
+      "t2": 106.86747104702299,
       "t1_hit": false
     }
   }
