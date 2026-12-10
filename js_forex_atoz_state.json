@@ -27,41 +27,15 @@
     "Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
     "Euro yields hold near 4-month lows ahead of Fed rate call",
     "Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027",
-    "U.S. dollar jumps after Fed hikes key interest rate"
+    "U.S. dollar jumps after Fed hikes key interest rate",
+    "Short-dated Treasury yields rise as CPI powers January Fed rate hike bets",
+    "Canadian dollar weakens as BoC signals pause",
+    "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says"
   ],
   "alerted_cooldown": {
-    "USDJPY=X_BUY": 1796875080.334096,
-    "EURCAD=X_BUY": 1796820812.339248,
-    "GBPCAD=X_BUY": 1796820813.055304
+    "USDJPY=X_BUY": 1796875080.334096
   },
   "active_trades": {
-    "CHFJPY=X": {
-      "pair": "CHF/JPY",
-      "side": "SELL",
-      "entry": 189.3419952392578,
-      "sl": 189.3419952392578,
-      "t1": 188.1282697251318,
-      "t2": 187.18426099192266,
-      "t1_hit": true
-    },
-    "NZDJPY=X": {
-      "pair": "NZD/JPY",
-      "side": "BUY",
-      "entry": 86.67900085449219,
-      "sl": 86.67900085449219,
-      "t1": 87.2511160265828,
-      "t2": 87.69609449376439,
-      "t1_hit": true
-    },
-    "USDJPY=X": {
-      "pair": "USD/JPY",
-      "side": "BUY",
-      "entry": 160.72799682617188,
-      "sl": 160.72799682617188,
-      "t1": 161.17711397152263,
-      "t2": 161.52642730679545,
-      "t1_hit": true
-    },
     "GBPCHF=X": {
       "pair": "GBP/CHF",
       "side": "BUY",
@@ -69,15 +43,6 @@
       "sl": 1.108970153390273,
       "t1": 1.1182657932181874,
       "t2": 1.1229136131321447,
-      "t1_hit": false
-    },
-    "AUDJPY=X": {
-      "pair": "AUD/JPY",
-      "side": "BUY",
-      "entry": 105.9209976196289,
-      "sl": 105.62522467356825,
-      "t1": 106.45338892253808,
-      "t2": 106.86747104702299,
       "t1_hit": false
     },
     "EURCAD=X": {
