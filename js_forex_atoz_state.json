@@ -25,14 +25,12 @@
     "Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
     "Nomura raises Bank of England rate hike forecast to three",
     "Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
-    "Euro yields hold near 4-month lows ahead of Fed rate call"
+    "Euro yields hold near 4-month lows ahead of Fed rate call",
+    "Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027",
+    "U.S. dollar jumps after Fed hikes key interest rate"
   ],
   "alerted_cooldown": {
-    "USDJPY=X_BUY": 1796741807.576815,
-    "GBPCHF=X_BUY": 1796741809.933412,
-    "GBPAUD=X_SELL": 1796778835.188146,
-    "AUDJPY=X_BUY": 1796778835.541604,
-    "AUDCAD=X_BUY": 1796778836.029535,
+    "USDJPY=X_BUY": 1796875080.334096,
     "EURCAD=X_BUY": 1796820812.339248,
     "GBPCAD=X_BUY": 1796820813.055304
   },
@@ -86,10 +84,10 @@
       "pair": "EUR/CAD",
       "side": "BUY",
       "entry": 1.5498000383377075,
-      "sl": 1.5468395245218414,
+      "sl": 1.5498000383377075,
       "t1": 1.5551289632062666,
       "t2": 1.5592736825484792,
-      "t1_hit": false
+      "t1_hit": true
     }
   }
 }
