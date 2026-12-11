@@ -30,10 +30,15 @@
     "U.S. dollar jumps after Fed hikes key interest rate",
     "Short-dated Treasury yields rise as CPI powers January Fed rate hike bets",
     "Canadian dollar weakens as BoC signals pause",
-    "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says"
+    "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
+    "Bonds rally worldwide as AI funding scare sends investors running for safety",
+    "Asian FX pressured as dollar holds near 21-month high; yen faces intervention risk",
+    "Dollar reclaims footing near 21-month high after hawkish Fed hike"
   ],
   "alerted_cooldown": {
-    "USDJPY=X_BUY": 1796875080.334096
+    "EURJPY=X_BUY": 1796982628.466294,
+    "EURGBP=X_BUY": 1796982628.773305,
+    "GBPAUD=X_SELL": 1796982629.407347
   },
   "active_trades": {
     "GBPCHF=X": {
@@ -53,6 +58,33 @@
       "t1": 1.5551289632062666,
       "t2": 1.5592736825484792,
       "t1_hit": true
+    },
+    "EURJPY=X": {
+      "pair": "EUR/JPY",
+      "side": "BUY",
+      "entry": 174.5449981689453,
+      "sl": 174.09898420329282,
+      "t1": 175.3478233071198,
+      "t2": 175.97224285903332,
+      "t1_hit": false
+    },
+    "EURGBP=X": {
+      "pair": "EUR/GBP",
+      "side": "BUY",
+      "entry": 0.8362299799919128,
+      "sl": 0.8346134168384611,
+      "t1": 0.839139793668126,
+      "t2": 0.8414029820829583,
+      "t1_hit": false
+    },
+    "GBPAUD=X": {
+      "pair": "GBP/AUD",
+      "side": "SELL",
+      "entry": 1.983839988708496,
+      "sl": 1.989794687701871,
+      "t1": 1.973121530520421,
+      "t2": 1.9647849519296963,
+      "t1_hit": false
     }
   }
 }
