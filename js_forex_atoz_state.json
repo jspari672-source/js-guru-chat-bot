@@ -38,11 +38,7 @@
     "Which major currencies have the strongest setup for the next 6 to 12 months?",
     "Where is the U.S. dollar headed after the latest Fed and inflation signals?"
   ],
-  "alerted_cooldown": {
-    "EURJPY=X_BUY": 1796982628.466294,
-    "EURGBP=X_BUY": 1796982628.773305,
-    "GBPAUD=X_SELL": 1796982629.407347
-  },
+  "alerted_cooldown": {},
   "active_trades": {
     "GBPCHF=X": {
       "pair": "GBP/CHF",
