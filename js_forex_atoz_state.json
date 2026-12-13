@@ -37,7 +37,9 @@
     "Dollar pauses below 21-month high yet eyes 7th weekly win",
     "Which major currencies have the strongest setup for the next 6 to 12 months?",
     "Where is the U.S. dollar headed after the latest Fed and inflation signals?",
-    "Bitcoin in the AI age: How real is the attack vector?"
+    "Bitcoin in the AI age: How real is the attack vector?",
+    "Goldman explains how to position in FX for more frequent growth shocks",
+    "Citi\u2019s post-FOMC FX playbook: 2 currencies to sell against the dollar"
   ],
   "alerted_cooldown": {},
   "active_trades": {
@@ -58,24 +60,6 @@
       "t1": 1.5551289632062666,
       "t2": 1.5592736825484792,
       "t1_hit": true
-    },
-    "EURJPY=X": {
-      "pair": "EUR/JPY",
-      "side": "BUY",
-      "entry": 174.5449981689453,
-      "sl": 174.09898420329282,
-      "t1": 175.3478233071198,
-      "t2": 175.97224285903332,
-      "t1_hit": false
-    },
-    "EURGBP=X": {
-      "pair": "EUR/GBP",
-      "side": "BUY",
-      "entry": 0.8362299799919128,
-      "sl": 0.8346134168384611,
-      "t1": 0.839139793668126,
-      "t2": 0.8414029820829583,
-      "t1_hit": false
     },
     "GBPAUD=X": {
       "pair": "GBP/AUD",
