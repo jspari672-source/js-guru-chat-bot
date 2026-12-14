@@ -39,9 +39,13 @@
     "Where is the U.S. dollar headed after the latest Fed and inflation signals?",
     "Bitcoin in the AI age: How real is the attack vector?",
     "Goldman explains how to position in FX for more frequent growth shocks",
-    "Citi\u2019s post-FOMC FX playbook: 2 currencies to sell against the dollar"
+    "Citi\u2019s post-FOMC FX playbook: 2 currencies to sell against the dollar",
+    "Global bonds catch breath ahead of central bank gauntlet",
+    "Dollar holds near 21-mth high ahead of c.bank-packed week"
   ],
-  "alerted_cooldown": {},
+  "alerted_cooldown": {
+    "GC=F_SELL": 1797245166.329479
+  },
   "active_trades": {
     "GBPCHF=X": {
       "pair": "GBP/CHF",
@@ -52,15 +56,6 @@
       "t2": 1.1229136131321447,
       "t1_hit": false
     },
-    "EURCAD=X": {
-      "pair": "EUR/CAD",
-      "side": "BUY",
-      "entry": 1.5498000383377075,
-      "sl": 1.5498000383377075,
-      "t1": 1.5551289632062666,
-      "t2": 1.5592736825484792,
-      "t1_hit": true
-    },
     "GBPAUD=X": {
       "pair": "GBP/AUD",
       "side": "SELL",
@@ -68,6 +63,15 @@
       "sl": 1.989794687701871,
       "t1": 1.973121530520421,
       "t2": 1.9647849519296963,
+      "t1_hit": false
+    },
+    "GC=F": {
+      "pair": "XAU/USD",
+      "side": "SELL",
+      "entry": 3697.0,
+      "sl": 3722.7095476617556,
+      "t1": 3650.72281420884,
+      "t2": 3614.729447482382,
       "t1_hit": false
     }
   }
