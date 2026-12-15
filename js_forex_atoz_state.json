@@ -41,7 +41,10 @@
     "Goldman explains how to position in FX for more frequent growth shocks",
     "Citi\u2019s post-FOMC FX playbook: 2 currencies to sell against the dollar",
     "Global bonds catch breath ahead of central bank gauntlet",
-    "Dollar holds near 21-mth high ahead of c.bank-packed week"
+    "Dollar holds near 21-mth high ahead of c.bank-packed week",
+    "Dollar at 21-mth high ahead of c.bank deluge; yuan falls on soft Nov data",
+    "Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions",
+    "Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022"
   ],
   "alerted_cooldown": {
     "GC=F_SELL": 1797245166.329479
@@ -63,15 +66,6 @@
       "sl": 1.989794687701871,
       "t1": 1.973121530520421,
       "t2": 1.9647849519296963,
-      "t1_hit": false
-    },
-    "GC=F": {
-      "pair": "XAU/USD",
-      "side": "SELL",
-      "entry": 3697.0,
-      "sl": 3722.7095476617556,
-      "t1": 3650.72281420884,
-      "t2": 3614.729447482382,
       "t1_hit": false
     }
   }
