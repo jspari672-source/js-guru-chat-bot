@@ -44,10 +44,14 @@
     "Dollar holds near 21-mth high ahead of c.bank-packed week",
     "Dollar at 21-mth high ahead of c.bank deluge; yuan falls on soft Nov data",
     "Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions",
-    "Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022"
+    "Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022",
+    "Dollar halts relentless rally after mixed U.S. producer inflation report",
+    "Canadian dollar ticks up as greenback dips on mixed U.S. producer inflation data",
+    "Treasury yields edge up as hot core producer prices offset softer annual inflation"
   ],
   "alerted_cooldown": {
-    "GC=F_SELL": 1797245166.329479
+    "AUDCAD=X_BUY": 1797393119.470415,
+    "AUDNZD=X_BUY": 1797393119.621016
   },
   "active_trades": {
     "GBPCHF=X": {
@@ -59,13 +63,22 @@
       "t2": 1.1229136131321447,
       "t1_hit": false
     },
-    "GBPAUD=X": {
-      "pair": "GBP/AUD",
-      "side": "SELL",
-      "entry": 1.983839988708496,
-      "sl": 1.989794687701871,
-      "t1": 1.973121530520421,
-      "t2": 1.9647849519296963,
+    "AUDCAD=X": {
+      "pair": "AUD/CAD",
+      "side": "BUY",
+      "entry": 0.9281399846076965,
+      "sl": 0.9243861293774297,
+      "t1": 0.9348969240221768,
+      "t2": 0.9401523213445504,
+      "t1_hit": false
+    },
+    "AUDNZD=X": {
+      "pair": "AUD/NZD",
+      "side": "BUY",
+      "entry": 1.2016099691390991,
+      "sl": 1.197758603584885,
+      "t1": 1.2085424271366845,
+      "t2": 1.213934338912584,
       "t1_hit": false
     }
   }
