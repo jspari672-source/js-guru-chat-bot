@@ -53,20 +53,24 @@
     "Citi sees NZD/JPY falling below \u00a580 in coming months",
     "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
     "Deutsche Bank sees near-term dollar pullback despite bullish 2027 outlook",
-    "Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar"
+    "Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar",
+    "Euro yields hold steady ahead of expected ECB, BoE rate hikes",
+    "Dollar steadies near 21-mth high as ECB, BOE rate hikes loom"
   ],
   "alerted_cooldown": {
-    "AUDCAD=X_BUY": 1797393119.470415,
-    "AUDNZD=X_BUY": 1797393119.621016
+    "USDJPY=X_SELL": 1797499177.658284,
+    "USDCHF=X_SELL": 1797499177.792446,
+    "EURCHF=X_SELL": 1797499179.405158,
+    "GBPCHF=X_SELL": 1797499179.810852
   },
   "active_trades": {
     "GBPCHF=X": {
       "pair": "GBP/CHF",
-      "side": "BUY",
-      "entry": 1.1122900247573853,
-      "sl": 1.108970153390273,
-      "t1": 1.1182657932181874,
-      "t2": 1.1229136131321447,
+      "side": "SELL",
+      "entry": 1.1120500564575195,
+      "sl": 1.1154630034671391,
+      "t1": 1.1059067518402044,
+      "t2": 1.1011286260267368,
       "t1_hit": false
     },
     "AUDCAD=X": {
@@ -85,6 +89,33 @@
       "sl": 1.197758603584885,
       "t1": 1.2085424271366845,
       "t2": 1.213934338912584,
+      "t1_hit": false
+    },
+    "USDCHF=X": {
+      "pair": "USD/CHF",
+      "side": "SELL",
+      "entry": 0.8701599836349487,
+      "sl": 0.8725319420923203,
+      "t1": 0.8658904584116799,
+      "t2": 0.8625697165713596,
+      "t1_hit": false
+    },
+    "EURCHF=X": {
+      "pair": "EUR/CHF",
+      "side": "SELL",
+      "entry": 0.931119978427887,
+      "sl": 0.9337348978403017,
+      "t1": 0.9264131234855404,
+      "t2": 0.9227522363081597,
+      "t1_hit": false
+    },
+    "USDJPY=X": {
+      "pair": "USD/JPY",
+      "side": "SELL",
+      "entry": 162.0260009765625,
+      "sl": 162.22205455472417,
+      "t1": 161.6731045358715,
+      "t2": 161.39862952644518,
       "t1_hit": false
     }
   }
