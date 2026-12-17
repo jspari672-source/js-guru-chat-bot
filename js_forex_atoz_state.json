@@ -55,7 +55,10 @@
     "Deutsche Bank sees near-term dollar pullback despite bullish 2027 outlook",
     "Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar",
     "Euro yields hold steady ahead of expected ECB, BoE rate hikes",
-    "Dollar steadies near 21-mth high as ECB, BOE rate hikes loom"
+    "Dollar steadies near 21-mth high as ECB, BOE rate hikes loom",
+    "U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear",
+    "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
+    "Dollar holds near 21-month high; Euro, pound at 18-month lows before rate calls"
   ],
   "alerted_cooldown": {
     "USDJPY=X_SELL": 1797499177.658284,
@@ -113,10 +116,10 @@
       "pair": "USD/JPY",
       "side": "SELL",
       "entry": 162.0260009765625,
-      "sl": 162.22205455472417,
+      "sl": 162.0260009765625,
       "t1": 161.6731045358715,
       "t2": 161.39862952644518,
-      "t1_hit": false
+      "t1_hit": true
     }
   }
 }
