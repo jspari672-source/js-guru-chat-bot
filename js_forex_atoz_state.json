@@ -60,14 +60,10 @@
     "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
     "Dollar holds near 21-month high; Euro, pound at 18-month lows before rate calls",
     "Canadian dollar set for best day in over two weeks as greenback halts rally",
-    "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions"
+    "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
+    "Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high"
   ],
-  "alerted_cooldown": {
-    "USDJPY=X_SELL": 1797499177.658284,
-    "USDCHF=X_SELL": 1797499177.792446,
-    "EURCHF=X_SELL": 1797499179.405158,
-    "GBPCHF=X_SELL": 1797499179.810852
-  },
+  "alerted_cooldown": {},
   "active_trades": {
     "GBPCHF=X": {
       "pair": "GBP/CHF",
