@@ -2,7 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "U.S. yields pause above 5% after sharpest jump in nearly three weeks",
     "USD/JPY tops \u00a5160 with no intervention, Citi eyes \u00a5164 trigger",
     "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
     "Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert",
@@ -61,7 +60,8 @@
     "Canadian dollar set for best day in over two weeks as greenback halts rally",
     "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
     "Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high",
-    "Yen pares gains, dollar stable after fresh BOJ rate hike"
+    "Yen pares gains, dollar stable after fresh BOJ rate hike",
+    "Loonie rises on better-than-expected retail sales, but set for a weekly loss"
   ],
   "alerted_cooldown": {
     "NZDJPY=X_BUY": 1797611430.55321
