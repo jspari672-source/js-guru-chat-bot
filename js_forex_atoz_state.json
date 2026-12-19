@@ -63,9 +63,7 @@
     "Loonie rises on better-than-expected retail sales, but set for a weekly loss",
     "Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions"
   ],
-  "alerted_cooldown": {
-    "NZDJPY=X_BUY": 1797611430.55321
-  },
+  "alerted_cooldown": {},
   "active_trades": {
     "GBPCHF=X": {
       "pair": "GBP/CHF",
