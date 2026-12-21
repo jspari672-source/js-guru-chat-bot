@@ -2,7 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
     "Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert",
     "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
     "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
@@ -61,7 +60,8 @@
     "Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high",
     "Yen pares gains, dollar stable after fresh BOJ rate hike",
     "Loonie rises on better-than-expected retail sales, but set for a weekly loss",
-    "Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions"
+    "Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions",
+    "Asian currencies mixed as dollar retreats; Korean won remains under pressure"
   ],
   "alerted_cooldown": {
     "NZDUSD=X_BUY": 1797812647.469573
