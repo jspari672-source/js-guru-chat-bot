@@ -2,8 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert",
-    "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
     "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
     "Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon",
     "Dollar retreats from 20-month high after US jobs data dents rate hike bets",
@@ -61,10 +59,13 @@
     "Yen pares gains, dollar stable after fresh BOJ rate hike",
     "Loonie rises on better-than-expected retail sales, but set for a weekly loss",
     "Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions",
-    "Asian currencies mixed as dollar retreats; Korean won remains under pressure"
+    "Asian currencies mixed as dollar retreats; Korean won remains under pressure",
+    "U.S. dollar weakens amid increased risk appetite, upcoming inflation data",
+    "Sterling today: Pound edges up as dollar eases into holiday week"
   ],
   "alerted_cooldown": {
-    "NZDUSD=X_BUY": 1797812647.469573
+    "NZDUSD=X_BUY": 1797812647.469573,
+    "GBPCAD=X_SELL": 1797866468.781769
   },
   "active_trades": {
     "GBPCHF=X": {
@@ -89,19 +90,19 @@
       "pair": "AUD/NZD",
       "side": "BUY",
       "entry": 1.2016099691390991,
-      "sl": 1.197758603584885,
+      "sl": 1.2016099691390991,
       "t1": 1.2085424271366845,
       "t2": 1.213934338912584,
-      "t1_hit": false
+      "t1_hit": true
     },
     "USDCHF=X": {
       "pair": "USD/CHF",
       "side": "SELL",
       "entry": 0.8701599836349487,
-      "sl": 0.8725319420923203,
+      "sl": 0.8701599836349487,
       "t1": 0.8658904584116799,
       "t2": 0.8625697165713596,
-      "t1_hit": false
+      "t1_hit": true
     },
     "EURCHF=X": {
       "pair": "EUR/CHF",
