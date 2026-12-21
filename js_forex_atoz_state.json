@@ -2,8 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
-    "Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon",
     "Dollar retreats from 20-month high after US jobs data dents rate hike bets",
     "U.S. Treasury yields fall after shock payrolls contraction",
     "What should forex traders watch as Fed and SNB decisions loom? UBS weighs in",
@@ -61,7 +59,9 @@
     "Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions",
     "Asian currencies mixed as dollar retreats; Korean won remains under pressure",
     "U.S. dollar weakens amid increased risk appetite, upcoming inflation data",
-    "Sterling today: Pound edges up as dollar eases into holiday week"
+    "Sterling today: Pound edges up as dollar eases into holiday week",
+    "Dollar pauses relentless rally after longest weekly win streak since November 2024",
+    "Loonie kicks off the week on a positive note amid dip in the U.S. dollar"
   ],
   "alerted_cooldown": {
     "NZDUSD=X_BUY": 1797812647.469573,
@@ -72,10 +72,10 @@
       "pair": "GBP/CHF",
       "side": "SELL",
       "entry": 1.1120500564575195,
-      "sl": 1.1154630034671391,
+      "sl": 1.1120500564575195,
       "t1": 1.1059067518402044,
       "t2": 1.1011286260267368,
-      "t1_hit": false
+      "t1_hit": true
     },
     "AUDCAD=X": {
       "pair": "AUD/CAD",
@@ -108,10 +108,10 @@
       "pair": "EUR/CHF",
       "side": "SELL",
       "entry": 0.931119978427887,
-      "sl": 0.9337348978403017,
+      "sl": 0.931119978427887,
       "t1": 0.9264131234855404,
       "t2": 0.9227522363081597,
-      "t1_hit": false
+      "t1_hit": true
     },
     "NZDJPY=X": {
       "pair": "NZD/JPY",
