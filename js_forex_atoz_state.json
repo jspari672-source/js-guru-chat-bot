@@ -64,8 +64,8 @@
     "Loonie kicks off the week on a positive note amid dip in the U.S. dollar"
   ],
   "alerted_cooldown": {
-    "NZDUSD=X_BUY": 1797812647.469573,
-    "GBPCAD=X_SELL": 1797866468.781769
+    "GBPCAD=X_SELL": 1797866468.781769,
+    "EURJPY=X_SELL": 1797910362.607084
   },
   "active_trades": {
     "GBPCHF=X": {
