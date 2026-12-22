@@ -2,8 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "U.S. yields  steady after recent surge; braces for Fed and supply test",
-    "Dollar pauses off 21-Month peak ahead of central bank gauntlet",
     "Sterling today: Pound edges up as dollar eases before Fed",
     "BofA recommends selling AUD/NZD ahead of central bank meetings",
     "Canadian dollar steadies as oil weighs, traders await central bank rate decisions",
@@ -61,7 +59,9 @@
     "Bank of America flags a potential rebound in the EUR/USD",
     "Asian FX steadies as dollar awaits U.S. inflation data, won pares rally",
     "Canadian dollar steadies after three-day rally as oil, U.S. rate outlook weigh",
-    "Dollar stabilizes around 21-month peak ahead of U.S. inflation data"
+    "Dollar stabilizes around 21-month peak ahead of U.S. inflation data",
+    "Bitcoin rises 6% to $47,580",
+    "Dollar flat near 21-month high a day ahead of key U.S. inflation data"
   ],
   "alerted_cooldown": {
     "EURJPY=X_SELL": 1797910362.607084,
