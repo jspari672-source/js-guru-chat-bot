@@ -2,9 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Dollar retreats from 20-month high after US jobs data dents rate hike bets",
-    "U.S. Treasury yields fall after shock payrolls contraction",
-    "What should forex traders watch as Fed and SNB decisions loom? UBS weighs in",
     "Dollar retreats after US jobs data but gained for sixth straight week",
     "Bitcoin down 13.8% at $41,399",
     "U.S. yields  steady after recent surge; braces for Fed and supply test",
@@ -61,11 +58,15 @@
     "U.S. dollar weakens amid increased risk appetite, upcoming inflation data",
     "Sterling today: Pound edges up as dollar eases into holiday week",
     "Dollar pauses relentless rally after longest weekly win streak since November 2024",
-    "Loonie kicks off the week on a positive note amid dip in the U.S. dollar"
+    "Loonie kicks off the week on a positive note amid dip in the U.S. dollar",
+    "Sterling today: Pound edges up before U.S. inflation data, shrugs off GDP revision",
+    "Bank of America flags a potential rebound in the EUR/USD",
+    "Asian FX steadies as dollar awaits U.S. inflation data, won pares rally"
   ],
   "alerted_cooldown": {
     "GBPCAD=X_SELL": 1797866468.781769,
-    "EURJPY=X_SELL": 1797910362.607084
+    "EURJPY=X_SELL": 1797910362.607084,
+    "GBPCHF=X_SELL": 1797936576.404584
   },
   "active_trades": {
     "GBPCHF=X": {
