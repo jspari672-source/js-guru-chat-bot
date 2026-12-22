@@ -2,8 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Dollar retreats after US jobs data but gained for sixth straight week",
-    "Bitcoin down 13.8% at $41,399",
     "U.S. yields  steady after recent surge; braces for Fed and supply test",
     "Dollar pauses off 21-Month peak ahead of central bank gauntlet",
     "Sterling today: Pound edges up as dollar eases before Fed",
@@ -61,10 +59,11 @@
     "Loonie kicks off the week on a positive note amid dip in the U.S. dollar",
     "Sterling today: Pound edges up before U.S. inflation data, shrugs off GDP revision",
     "Bank of America flags a potential rebound in the EUR/USD",
-    "Asian FX steadies as dollar awaits U.S. inflation data, won pares rally"
+    "Asian FX steadies as dollar awaits U.S. inflation data, won pares rally",
+    "Canadian dollar steadies after three-day rally as oil, U.S. rate outlook weigh",
+    "Dollar stabilizes around 21-month peak ahead of U.S. inflation data"
   ],
   "alerted_cooldown": {
-    "GBPCAD=X_SELL": 1797866468.781769,
     "EURJPY=X_SELL": 1797910362.607084,
     "GBPCHF=X_SELL": 1797936576.404584
   },
