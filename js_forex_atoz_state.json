@@ -2,9 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Canadian dollar steadies as oil weighs, traders await central bank rate decisions",
-    "U.S. yields edge higher ahead of auction and Fed decision",
-    "Sterling today: Pound steady as dollar braces for Fed decision",
     "Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
     "Nomura raises Bank of England rate hike forecast to three",
     "Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
@@ -61,10 +58,14 @@
     "Bitcoin rises 6% to $47,580",
     "Dollar flat near 21-month high a day ahead of key U.S. inflation data",
     "Asian currencies retreat as dollar firms ahead of U.S. inflation data",
-    "Australia\u2019s Perpetual faces KKR court action over scrapped A$2.18 billion deal"
+    "Australia\u2019s Perpetual faces KKR court action over scrapped A$2.18 billion deal",
+    "Latin American currencies mixed as inflation pressures persist",
+    "How Citi sees the U.S. dollar trading next",
+    "U.S. dollar firms after hotter-than-expected inflation data"
   ],
   "alerted_cooldown": {
-    "GBPCHF=X_SELL": 1797936576.404584
+    "GBPAUD=X_SELL": 1798045853.812218,
+    "SI=F_BUY": 1798045856.100086
   },
   "active_trades": {
     "GBPCHF=X": {
