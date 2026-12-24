@@ -2,9 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Nomura raises Bank of England rate hike forecast to three",
-    "Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
-    "Euro yields hold near 4-month lows ahead of Fed rate call",
     "Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027",
     "U.S. dollar jumps after Fed hikes key interest rate",
     "Short-dated Treasury yields rise as CPI powers January Fed rate hike bets",
@@ -61,7 +58,10 @@
     "Latin American currencies mixed as inflation pressures persist",
     "How Citi sees the U.S. dollar trading next",
     "U.S. dollar firms after hotter-than-expected inflation data",
-    "Asian currencies mixed as yuan, ringgit gain; dollar holds near 21-month high"
+    "Asian currencies mixed as yuan, ringgit gain; dollar holds near 21-month high",
+    "Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve",
+    "RBI sells net $23.8B in forex market in October",
+    "U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears"
   ],
   "alerted_cooldown": {
     "GBPAUD=X_SELL": 1798045853.812218,
@@ -101,15 +101,6 @@
       "t2": 1.213934338912584,
       "t1_hit": true
     },
-    "USDCHF=X": {
-      "pair": "USD/CHF",
-      "side": "SELL",
-      "entry": 0.8701599836349487,
-      "sl": 0.8701599836349487,
-      "t1": 0.8658904584116799,
-      "t2": 0.8625697165713596,
-      "t1_hit": true
-    },
     "EURCHF=X": {
       "pair": "EUR/CHF",
       "side": "SELL",
@@ -123,10 +114,10 @@
       "pair": "NZD/JPY",
       "side": "BUY",
       "entry": 86.63300323486328,
-      "sl": 86.3632995051057,
+      "sl": 86.63300323486328,
       "t1": 87.11846994842692,
       "t2": 87.49605517008754,
-      "t1_hit": false
+      "t1_hit": true
     }
   }
 }
