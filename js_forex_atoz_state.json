@@ -64,8 +64,6 @@
     "U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears"
   ],
   "alerted_cooldown": {
-    "GBPAUD=X_SELL": 1798045853.812218,
-    "SI=F_BUY": 1798045856.100086,
     "NZDUSD=X_BUY": 1798063007.907753,
     "EURJPY=X_BUY": 1798078723.947224,
     "EURCAD=X_BUY": 1798078724.561731,
