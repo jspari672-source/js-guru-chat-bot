@@ -2,7 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
     "Nomura raises Bank of England rate hike forecast to three",
     "Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
     "Euro yields hold near 4-month lows ahead of Fed rate call",
@@ -61,7 +60,8 @@
     "Australia\u2019s Perpetual faces KKR court action over scrapped A$2.18 billion deal",
     "Latin American currencies mixed as inflation pressures persist",
     "How Citi sees the U.S. dollar trading next",
-    "U.S. dollar firms after hotter-than-expected inflation data"
+    "U.S. dollar firms after hotter-than-expected inflation data",
+    "Asian currencies mixed as yuan, ringgit gain; dollar holds near 21-month high"
   ],
   "alerted_cooldown": {
     "GBPAUD=X_SELL": 1798045853.812218,
@@ -70,7 +70,8 @@
     "EURJPY=X_BUY": 1798078723.947224,
     "EURCAD=X_BUY": 1798078724.561731,
     "GBPCHF=X_BUY": 1798078725.109791,
-    "AUDNZD=X_SELL": 1798078725.866477
+    "AUDNZD=X_SELL": 1798078725.866477,
+    "GC=F_BUY": 1798103400.209601
   },
   "active_trades": {
     "GBPCHF=X": {
@@ -86,10 +87,10 @@
       "pair": "AUD/CAD",
       "side": "BUY",
       "entry": 0.9281399846076965,
-      "sl": 0.9243861293774297,
+      "sl": 0.9281399846076965,
       "t1": 0.9348969240221768,
       "t2": 0.9401523213445504,
-      "t1_hit": false
+      "t1_hit": true
     },
     "AUDNZD=X": {
       "pair": "AUD/NZD",
