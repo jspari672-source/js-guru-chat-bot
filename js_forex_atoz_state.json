@@ -64,11 +64,8 @@
     "Dollar eases as China trade truce lifts yuan, inflation limits losses"
   ],
   "alerted_cooldown": {
-    "EURJPY=X_BUY": 1798078723.947224,
-    "EURCAD=X_BUY": 1798078724.561731,
-    "GBPCHF=X_BUY": 1798078725.109791,
-    "AUDNZD=X_SELL": 1798078725.866477,
-    "GC=F_BUY": 1798103400.209601
+    "GC=F_BUY": 1798103400.209601,
+    "USDCHF=X_SELL": 1798186091.22806
   },
   "active_trades": {
     "GBPCHF=X": {
@@ -98,23 +95,14 @@
       "t2": 1.213934338912584,
       "t1_hit": true
     },
-    "EURCHF=X": {
-      "pair": "EUR/CHF",
+    "USDCHF=X": {
+      "pair": "USD/CHF",
       "side": "SELL",
-      "entry": 0.931119978427887,
-      "sl": 0.931119978427887,
-      "t1": 0.9264131234855404,
-      "t2": 0.9227522363081597,
-      "t1_hit": true
-    },
-    "NZDJPY=X": {
-      "pair": "NZD/JPY",
-      "side": "BUY",
-      "entry": 86.63300323486328,
-      "sl": 86.63300323486328,
-      "t1": 87.11846994842692,
-      "t2": 87.49605517008754,
-      "t1_hit": true
+      "entry": 0.8611000180244446,
+      "sl": 0.863537989237196,
+      "t1": 0.8567116698414919,
+      "t2": 0.8532985101436399,
+      "t1_hit": false
     }
   }
 }
