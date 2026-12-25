@@ -2,7 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "U.S. dollar jumps after Fed hikes key interest rate",
     "Short-dated Treasury yields rise as CPI powers January Fed rate hike bets",
     "Canadian dollar weakens as BoC signals pause",
     "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
@@ -61,11 +60,13 @@
     "Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve",
     "RBI sells net $23.8B in forex market in October",
     "U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears",
-    "Dollar eases as China trade truce lifts yuan, inflation limits losses"
+    "Dollar eases as China trade truce lifts yuan, inflation limits losses",
+    "Chinese yuan weakens as U.S. chip restrictions spur trade war fears"
   ],
   "alerted_cooldown": {
-    "GC=F_BUY": 1798103400.209601,
-    "USDCHF=X_SELL": 1798186091.22806
+    "USDCHF=X_SELL": 1798213455.669185,
+    "GBPJPY=X_BUY": 1798213457.001632,
+    "CHFJPY=X_BUY": 1798213459.391925
   },
   "active_trades": {
     "GBPCHF=X": {
@@ -102,6 +103,24 @@
       "sl": 0.863537989237196,
       "t1": 0.8567116698414919,
       "t2": 0.8532985101436399,
+      "t1_hit": false
+    },
+    "GBPJPY=X": {
+      "pair": "GBP/JPY",
+      "side": "BUY",
+      "entry": 207.16099548339844,
+      "sl": 206.14554700018422,
+      "t1": 208.98880275318402,
+      "t2": 210.41043062968393,
+      "t1_hit": false
+    },
+    "CHFJPY=X": {
+      "pair": "CHF/JPY",
+      "side": "BUY",
+      "entry": 187.81500244140625,
+      "sl": 186.0057656055625,
+      "t1": 191.071628745925,
+      "t2": 193.6045603161063,
       "t1_hit": false
     }
   }
