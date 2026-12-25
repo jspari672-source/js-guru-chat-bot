@@ -2,7 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027",
     "U.S. dollar jumps after Fed hikes key interest rate",
     "Short-dated Treasury yields rise as CPI powers January Fed rate hike bets",
     "Canadian dollar weakens as BoC signals pause",
@@ -61,10 +60,10 @@
     "Asian currencies mixed as yuan, ringgit gain; dollar holds near 21-month high",
     "Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve",
     "RBI sells net $23.8B in forex market in October",
-    "U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears"
+    "U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears",
+    "Dollar eases as China trade truce lifts yuan, inflation limits losses"
   ],
   "alerted_cooldown": {
-    "NZDUSD=X_BUY": 1798063007.907753,
     "EURJPY=X_BUY": 1798078723.947224,
     "EURCAD=X_BUY": 1798078724.561731,
     "GBPCHF=X_BUY": 1798078725.109791,
