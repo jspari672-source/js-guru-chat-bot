@@ -2,7 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Short-dated Treasury yields rise as CPI powers January Fed rate hike bets",
     "Canadian dollar weakens as BoC signals pause",
     "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
     "Bonds rally worldwide as AI funding scare sends investors running for safety",
@@ -61,7 +60,8 @@
     "RBI sells net $23.8B in forex market in October",
     "U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears",
     "Dollar eases as China trade truce lifts yuan, inflation limits losses",
-    "Chinese yuan weakens as U.S. chip restrictions spur trade war fears"
+    "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
+    "Citi\u2019s 2027 USD/JPY forecast: Key rate drivers and currency targets"
   ],
   "alerted_cooldown": {
     "USDCHF=X_SELL": 1798232138.923761,
