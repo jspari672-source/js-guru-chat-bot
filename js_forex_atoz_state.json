@@ -63,11 +63,7 @@
     "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
     "Citi\u2019s 2027 USD/JPY forecast: Key rate drivers and currency targets"
   ],
-  "alerted_cooldown": {
-    "USDCHF=X_SELL": 1798232138.923761,
-    "GBPJPY=X_BUY": 1798232139.88585,
-    "CHFJPY=X_BUY": 1798232141.555284
-  },
+  "alerted_cooldown": {},
   "active_trades": {
     "GBPCHF=X": {
       "pair": "GBP/CHF",
