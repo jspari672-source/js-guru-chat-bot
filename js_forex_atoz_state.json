@@ -2,8 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Canadian dollar weakens as BoC signals pause",
-    "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
     "Bonds rally worldwide as AI funding scare sends investors running for safety",
     "Asian FX pressured as dollar holds near 21-month high; yen faces intervention risk",
     "Dollar reclaims footing near 21-month high after hawkish Fed hike",
@@ -61,20 +59,23 @@
     "U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears",
     "Dollar eases as China trade truce lifts yuan, inflation limits losses",
     "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
-    "Citi\u2019s 2027 USD/JPY forecast: Key rate drivers and currency targets"
+    "Citi\u2019s 2027 USD/JPY forecast: Key rate drivers and currency targets",
+    "Asia FX: Yen hits 5-month low as BOJ flags inflation risks from currency weakness",
+    "Yen briefly hits 5-month low after BOJ policy signals"
   ],
   "alerted_cooldown": {
-    "USDCHF=X_SELL": 1798415646.381997
+    "USDCHF=X_SELL": 1798415646.381997,
+    "GBPCHF=X_BUY": 1798433929.735331
   },
   "active_trades": {
     "GBPCHF=X": {
       "pair": "GBP/CHF",
-      "side": "SELL",
-      "entry": 1.1120500564575195,
-      "sl": 1.1120500564575195,
-      "t1": 1.1059067518402044,
-      "t2": 1.1011286260267368,
-      "t1_hit": true
+      "side": "BUY",
+      "entry": 1.103790044784546,
+      "sl": 1.1014073363436854,
+      "t1": 1.108078919978095,
+      "t2": 1.1114147117952995,
+      "t1_hit": false
     },
     "AUDCAD=X": {
       "pair": "AUD/CAD",
@@ -93,15 +94,6 @@
       "t1": 1.2085424271366845,
       "t2": 1.213934338912584,
       "t1_hit": true
-    },
-    "USDCHF=X": {
-      "pair": "USD/CHF",
-      "side": "SELL",
-      "entry": 0.8611000180244446,
-      "sl": 0.863537989237196,
-      "t1": 0.8567116698414919,
-      "t2": 0.8532985101436399,
-      "t1_hit": false
     },
     "GBPJPY=X": {
       "pair": "GBP/JPY",
