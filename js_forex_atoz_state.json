@@ -2,7 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Bonds rally worldwide as AI funding scare sends investors running for safety",
     "Asian FX pressured as dollar holds near 21-month high; yen faces intervention risk",
     "Dollar reclaims footing near 21-month high after hawkish Fed hike",
     "Dollar pauses below 21-month high yet eyes 7th weekly win",
@@ -61,7 +60,8 @@
     "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
     "Citi\u2019s 2027 USD/JPY forecast: Key rate drivers and currency targets",
     "Asia FX: Yen hits 5-month low as BOJ flags inflation risks from currency weakness",
-    "Yen briefly hits 5-month low after BOJ policy signals"
+    "Yen briefly hits 5-month low after BOJ policy signals",
+    "Dollar rises as chip curbs and US strike on Cuba hit risk appetite"
   ],
   "alerted_cooldown": {
     "USDCHF=X_SELL": 1798415646.381997,
