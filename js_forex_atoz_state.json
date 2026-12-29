@@ -2,9 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Dollar pauses below 21-month high yet eyes 7th weekly win",
-    "Which major currencies have the strongest setup for the next 6 to 12 months?",
-    "Where is the U.S. dollar headed after the latest Fed and inflation signals?",
     "Bitcoin in the AI age: How real is the attack vector?",
     "Goldman explains how to position in FX for more frequent growth shocks",
     "Citi\u2019s post-FOMC FX playbook: 2 currencies to sell against the dollar",
@@ -61,7 +58,10 @@
     "Yen briefly hits 5-month low after BOJ policy signals",
     "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
     "Dollar stands strong, yen stays weak after US strikes on Cuba",
-    "Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand"
+    "Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand",
+    "Treasury yields jump to multi-week highs as haven demand fades, inflation worries",
+    "Dollar pauses after rally as investors take Cuba strike in stride",
+    "Sterling today: Pound inches up as Fed outlook and global tensions cap gains"
   ],
   "alerted_cooldown": {
     "AUDNZD=X_BUY": 1798501769.614241
