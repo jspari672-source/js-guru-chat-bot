@@ -2,7 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Bitcoin in the AI age: How real is the attack vector?",
     "Goldman explains how to position in FX for more frequent growth shocks",
     "Citi\u2019s post-FOMC FX playbook: 2 currencies to sell against the dollar",
     "Global bonds catch breath ahead of central bank gauntlet",
@@ -61,7 +60,8 @@
     "Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand",
     "Treasury yields jump to multi-week highs as haven demand fades, inflation worries",
     "Dollar pauses after rally as investors take Cuba strike in stride",
-    "Sterling today: Pound inches up as Fed outlook and global tensions cap gains"
+    "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
+    "Dollar reaches 22-month high as Fed minutes loom"
   ],
   "alerted_cooldown": {
     "AUDNZD=X_BUY": 1798501769.614241
