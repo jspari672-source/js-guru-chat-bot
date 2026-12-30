@@ -2,7 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Citi\u2019s post-FOMC FX playbook: 2 currencies to sell against the dollar",
     "Global bonds catch breath ahead of central bank gauntlet",
     "Dollar holds near 21-mth high ahead of c.bank-packed week",
     "Dollar at 21-mth high ahead of c.bank deluge; yuan falls on soft Nov data",
@@ -61,7 +60,8 @@
     "Dollar pauses after rally as investors take Cuba strike in stride",
     "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
     "Dollar reaches 22-month high as Fed minutes loom",
-    "Dollar holds firm as Cuba strike and chip dispute rattle markets"
+    "Dollar holds firm as Cuba strike and chip dispute rattle markets",
+    "Asian FX: Yen nears intervention levels as dollar heads for decade-best year"
   ],
   "alerted_cooldown": {
     "USDCHF=X_SELL": 1798597693.124058,
@@ -114,15 +114,6 @@
       "sl": 186.0057656055625,
       "t1": 191.071628745925,
       "t2": 193.6045603161063,
-      "t1_hit": false
-    },
-    "NZDUSD=X": {
-      "pair": "NZD/USD",
-      "side": "BUY",
-      "entry": 0.5378946661949158,
-      "sl": 0.5369368177125967,
-      "t1": 0.53961879346309,
-      "t2": 0.5409597813383368,
       "t1_hit": false
     }
   }
