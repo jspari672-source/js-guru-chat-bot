@@ -2,8 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions",
-    "Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022",
     "Dollar halts relentless rally after mixed U.S. producer inflation report",
     "Canadian dollar ticks up as greenback dips on mixed U.S. producer inflation data",
     "Treasury yields edge up as hot core producer prices offset softer annual inflation",
@@ -61,7 +59,9 @@
     "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
     "Treasury yields rise for second day as investors brace for Fed minutes",
     "Dollar hovers near 22-month high before minutes, on track for decade-best year",
-    "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets"
+    "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets",
+    "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
+    "Dollar holds near 22-month high as Fed minutes show more rate hikes likely"
   ],
   "alerted_cooldown": {
     "USDCHF=X_SELL": 1798597693.124058,
