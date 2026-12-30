@@ -2,9 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Global bonds catch breath ahead of central bank gauntlet",
-    "Dollar holds near 21-mth high ahead of c.bank-packed week",
-    "Dollar at 21-mth high ahead of c.bank deluge; yuan falls on soft Nov data",
     "Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions",
     "Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022",
     "Dollar halts relentless rally after mixed U.S. producer inflation report",
@@ -61,14 +58,18 @@
     "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
     "Dollar reaches 22-month high as Fed minutes loom",
     "Dollar holds firm as Cuba strike and chip dispute rattle markets",
-    "Asian FX: Yen nears intervention levels as dollar heads for decade-best year"
+    "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
+    "Treasury yields rise for second day as investors brace for Fed minutes",
+    "Dollar hovers near 22-month high before minutes, on track for decade-best year",
+    "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets"
   ],
   "alerted_cooldown": {
     "USDCHF=X_SELL": 1798597693.124058,
     "NZDUSD=X_BUY": 1798597693.602739,
     "NZDJPY=X_BUY": 1798597695.500356,
     "CHFJPY=X_BUY": 1798597695.59011,
-    "AUDNZD=X_SELL": 1798597695.914349
+    "AUDNZD=X_SELL": 1798597695.914349,
+    "GC=F_SELL": 1798651724.270804
   },
   "active_trades": {
     "GBPCHF=X": {
@@ -114,6 +115,15 @@
       "sl": 186.0057656055625,
       "t1": 191.071628745925,
       "t2": 193.6045603161063,
+      "t1_hit": false
+    },
+    "GC=F": {
+      "pair": "XAU/USD",
+      "side": "SELL",
+      "entry": 3529.5,
+      "sl": 3555.210953892505,
+      "t1": 3483.220282993491,
+      "t2": 3447.2249475439835,
       "t1_hit": false
     }
   }
