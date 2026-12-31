@@ -2,7 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Dollar halts relentless rally after mixed U.S. producer inflation report",
     "Canadian dollar ticks up as greenback dips on mixed U.S. producer inflation data",
     "Treasury yields edge up as hot core producer prices offset softer annual inflation",
     "Dollar holds gains after flat U.S. retail sales; sterling slips on soft UK CPI",
@@ -61,14 +60,10 @@
     "Dollar hovers near 22-month high before minutes, on track for decade-best year",
     "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets",
     "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
-    "Dollar holds near 22-month high as Fed minutes show more rate hikes likely"
+    "Dollar holds near 22-month high as Fed minutes show more rate hikes likely",
+    "Trump imposes 15% tariff on refined copper imports from January 1"
   ],
   "alerted_cooldown": {
-    "USDCHF=X_SELL": 1798597693.124058,
-    "NZDUSD=X_BUY": 1798597693.602739,
-    "NZDJPY=X_BUY": 1798597695.500356,
-    "CHFJPY=X_BUY": 1798597695.59011,
-    "AUDNZD=X_SELL": 1798597695.914349,
     "GC=F_SELL": 1798651724.270804
   },
   "active_trades": {
