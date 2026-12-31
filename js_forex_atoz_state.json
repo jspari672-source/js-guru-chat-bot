@@ -2,8 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "U.S. yields bounce off 3-week lows as 10-year snaps 5-day rally",
-    "Citi sees NZD/JPY falling below \u00a580 in coming months",
     "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
     "Deutsche Bank sees near-term dollar pullback despite bullish 2027 outlook",
     "Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar",
@@ -61,11 +59,11 @@
     "Trump imposes 15% tariff on refined copper imports from January 1",
     "Trump hits refined copper imports with 15% tariff",
     "Dollar closes out best year since 2015 as Fed hike bets swamp euro, pound",
-    "Reaction to US imposing import tariffs on refined copper"
+    "Reaction to US imposing import tariffs on refined copper",
+    "U.S. 10-year yield heads for 1st year-end above 5% since 2001 on Fed pivots",
+    "Breaking down the dollar\u2019s future as the world\u2019s leading currency"
   ],
-  "alerted_cooldown": {
-    "GC=F_SELL": 1798651724.270804
-  },
+  "alerted_cooldown": {},
   "active_trades": {
     "GBPCHF=X": {
       "pair": "GBP/CHF",
