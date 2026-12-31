@@ -2,9 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Canadian dollar ticks up as greenback dips on mixed U.S. producer inflation data",
-    "Treasury yields edge up as hot core producer prices offset softer annual inflation",
-    "Dollar holds gains after flat U.S. retail sales; sterling slips on soft UK CPI",
     "U.S. yields bounce off 3-week lows as 10-year snaps 5-day rally",
     "Citi sees NZD/JPY falling below \u00a580 in coming months",
     "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
@@ -61,7 +58,10 @@
     "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets",
     "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
     "Dollar holds near 22-month high as Fed minutes show more rate hikes likely",
-    "Trump imposes 15% tariff on refined copper imports from January 1"
+    "Trump imposes 15% tariff on refined copper imports from January 1",
+    "Trump hits refined copper imports with 15% tariff",
+    "Dollar closes out best year since 2015 as Fed hike bets swamp euro, pound",
+    "Reaction to US imposing import tariffs on refined copper"
   ],
   "alerted_cooldown": {
     "GC=F_SELL": 1798651724.270804
