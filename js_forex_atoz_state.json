@@ -2,8 +2,6 @@
   "init": false,
   "last_update_id": 0,
   "seen_news": [
-    "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
-    "Deutsche Bank sees near-term dollar pullback despite bullish 2027 outlook",
     "Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar",
     "Euro yields hold steady ahead of expected ECB, BoE rate hikes",
     "Dollar steadies near 21-mth high as ECB, BOE rate hikes loom",
@@ -61,7 +59,9 @@
     "Dollar closes out best year since 2015 as Fed hike bets swamp euro, pound",
     "Reaction to US imposing import tariffs on refined copper",
     "U.S. 10-year yield heads for 1st year-end above 5% since 2001 on Fed pivots",
-    "Breaking down the dollar\u2019s future as the world\u2019s leading currency"
+    "Breaking down the dollar\u2019s future as the world\u2019s leading currency",
+    "Loonie ends 2026 on a sour note, drops about 5% for the year",
+    "Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound"
   ],
   "alerted_cooldown": {},
   "active_trades": {
@@ -69,10 +69,10 @@
       "pair": "GBP/CHF",
       "side": "BUY",
       "entry": 1.103790044784546,
-      "sl": 1.1014073363436854,
+      "sl": 1.103790044784546,
       "t1": 1.108078919978095,
       "t2": 1.1114147117952995,
-      "t1_hit": false
+      "t1_hit": true
     },
     "AUDCAD=X": {
       "pair": "AUD/CAD",
@@ -87,10 +87,10 @@
       "pair": "AUD/NZD",
       "side": "BUY",
       "entry": 1.210569977760315,
-      "sl": 1.2071945088402216,
+      "sl": 1.210569977760315,
       "t1": 1.2166458218164828,
       "t2": 1.2213714783046137,
-      "t1_hit": false
+      "t1_hit": true
     },
     "GBPJPY=X": {
       "pair": "GBP/JPY",
